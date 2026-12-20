@@ -1,1 +1,0 @@
-{"root":["./vite.config.ts","./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/core/communities.ts","./src/core/modules.tsx","./src/core/components/communitycard.tsx","./src/core/layout/appshell.tsx","./src/core/pages/communitiespage.tsx","./src/core/pages/communitypage.tsx","./src/core/pages/notfoundpage.tsx"],"version":"5.9.3"}
